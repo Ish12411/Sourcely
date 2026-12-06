@@ -62,7 +62,7 @@ export default function PrivacyPage() {
             items={[
               [
                 "Your account.",
-                "Your email address. Your password is handled by our sign-in provider and stored only as a secure hash — Sourcely never sees it. If you sign in with Google on the website, Google shares your email address with us. Your account also records when you confirmed you're 13 or older and when you agreed to the AI processing described below.",
+                "Your email address. Your password is handled by our sign-in provider and stored only as a secure hash — Sourcely never sees it. Your account also records when you confirmed you're 13 or older and when you agreed to the AI processing described below.",
               ],
               [
                 "Your research.",
